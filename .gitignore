@@ -1,0 +1,6 @@
+graphicbank\compress.exe
+temp_build
+ignore
+*.zip
+asm6f_64.exe
+*.mlb
